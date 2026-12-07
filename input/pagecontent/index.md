@@ -2,7 +2,7 @@ FHIR IG Spain Core es un borrador de guía de implementación que define perfile
 
 ### Paciente
 
-El [perfil PatientEsCore](StructureDefinition-patient-es-core.html) deriva de [Patient (EU core)][patient-eu-core]. Cada `Patient.name` puede incluir el apellido paterno y el materno por separado mediante las extensiones estándar de FHIR R4 `humanname-fathers-family` y `humanname-mothers-family`, siguiendo el modelo de SERIS. Cada extensión es opcional y se admite como máximo una vez por nombre. `Patient.name.family` conserva el texto completo de los apellidos en su orden de presentación. En JSON, las extensiones se incluyen en `name._family.extension`, tal como muestra el [ejemplo ficticio](Patient-paciente-dos-apellidos.html).
+El [perfil PatientEsCore](StructureDefinition-patient-es-core.html) deriva de [Patient (EU core)][patient-eu-core]. Cada `Patient.name` puede incluir el apellido paterno y el materno por separado mediante las extensiones estándar de FHIR R4 `humanname-fathers-family` y `humanname-mothers-family`. Cada extensión es opcional y se admite como máximo una vez por nombre. `Patient.name.family` conserva el texto completo de los apellidos en su orden de presentación. En JSON, las extensiones se incluyen en `name._family.extension`, tal como muestra el [ejemplo ficticio](Patient-paciente-dos-apellidos.html).
 
 ### Próximos perfiles y restricciones
 

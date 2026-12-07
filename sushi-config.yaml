@@ -1,19 +1,30 @@
+# ╭─────────────────────────Commonly Used ImplementationGuide Properties───────────────────────────╮
+# │  The properties below are used to create the ImplementationGuide resource. The most commonly   │
+# │  used properties are included. For a list of all supported properties and their functions,     │
+# │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 id: fhir.es.core
 canonical: https://novillof.github.io/fhir-ig-spain-core
 name: FHIRIGSpainCore
 title: FHIR IG Spain Core
-description: Guía de implementación base para el intercambio de datos sanitarios en España.
-status: draft
+description: Guía de implementación FHIR base para el intercambio de datos sanitarios en España.
+status: draft # draft | active | retired | unknown
 version: 0.1.0
-fhirVersion: 4.0.1
+fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 releaseLabel: draft
 language: es
-jurisdiction: urn:iso:std:iso:3166#ES "Spain"
+# license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
+jurisdiction: urn:iso:std:iso:3166#ES "Spain" # https://www.hl7.org/fhir/valueset-jurisdiction.html
+experimental: false
 publisher:
   name: Francisco Novillo Pérez
   url: https://github.com/novillof
-
+  email: fnovper@gmail.com
+# The dependencies property corresponds to IG.dependsOn. The key is the
+# package id and the value is the version (or dev/current). For advanced
+# use cases, the value can be an object with keys for id, uri, and version.
+#
 dependencies:
   hl7.fhir.eu.base: 2.0.1
 
@@ -21,9 +32,11 @@ parameters:
   i18n-default-lang: es
 
 menu:
-  Inicio: index.html
-  Artefactos: artifacts.html
-  Acerca de: acerca-de.html
+  Home: index.html
+  Artifacts: artifacts.html
+  About: about.html
+  External:
+    EU Core (R4): https://hl7.eu/fhir/base/index.html
 
 instanceOptions:
   manualSliceOrdering: true
