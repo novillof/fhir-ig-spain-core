@@ -1,0 +1,29 @@
+id: fhir.es.core
+canonical: https://novillof.github.io/fhir-ig-spain-core
+name: FHIRIGSpainCore
+title: FHIR IG Spain Core
+description: Guía de implementación base para el intercambio de datos sanitarios en España.
+status: draft
+version: 0.1.0
+fhirVersion: 4.0.1
+copyrightYear: 2026+
+releaseLabel: draft
+language: es
+jurisdiction: urn:iso:std:iso:3166#ES "Spain"
+publisher:
+  name: Francisco Novillo Pérez
+  url: https://github.com/novillof
+
+dependencies:
+  hl7.fhir.eu.base: 2.0.1
+
+parameters:
+  i18n-default-lang: es
+
+menu:
+  Inicio: index.html
+  Artefactos: artifacts.html
+  Acerca de: acerca-de.html
+
+instanceOptions:
+  manualSliceOrdering: true
