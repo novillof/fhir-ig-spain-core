@@ -2,7 +2,7 @@ Instance: paciente-dos-apellidos
 InstanceOf: PatientEsCore
 Usage: #example
 Title: "Paciente con dos apellidos"
-Description: "Ejemplo ficticio que conserva los apellidos completos y registra por separado el apellido paterno y el materno."
+Description: "Ejemplo ficticio con apellidos paterno y materno separados y una dirección con provincia."
 
 * birthDate = "1985-04-12"
 * name.use = #official
@@ -10,3 +10,8 @@ Description: "Ejemplo ficticio que conserva los apellidos completos y registra p
 * name.family = "Martín Ruiz"
 * name.family.extension[apellidoPaterno].valueString = "Martín"
 * name.family.extension[apellidoMaterno].valueString = "Ruiz"
+
+* address.use = #home
+* address.district = "Sigüenza"
+* address.extension[provincia].valueString = "Guadalajara"
+* address.state = "Castilla-La Mancha"

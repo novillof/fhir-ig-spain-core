@@ -25,3 +25,8 @@ Para generar y validar la guía HTML desde la raíz del repositorio, usa `_build
 [publisher]: https://github.com/HL7/fhir-ig-publisher
 [eehrxf]: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17512-European-Health-Data-Space-specifications-for-the-European-electronic-health-exchange-format-EEHRxF-_en
 [eehrxf-r4]: https://ec.europa.eu/info/law/better-regulation/api/download/090166e5374c0181#page=7
+
+
+## Publicación
+
+Canonical / permanent URL: https://novillof.github.io/fhir-ig-spain-core (generated with github-pages)
