@@ -30,6 +30,7 @@ dependencies:
 
 parameters:
   i18n-default-lang: es
+  path-expansion-params: ../../input/terminology-expansion.json
 
 menu:
   Home: index.html
