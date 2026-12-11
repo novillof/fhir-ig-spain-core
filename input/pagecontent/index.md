@@ -4,6 +4,6 @@ El objetivo inicial es demostrar que una guía FHIR de ámbito nacional es viabl
 
 ### Alcance
 
-La guía incluye perfiles de [paciente](StructureDefinition-patient-es-core.html), [profesional sanitario](StructureDefinition-practitioner-es-core.html), [rol profesional](StructureDefinition-practitioner-role-es-core.html) y [organización sanitaria](StructureDefinition-organization-es-core.html). Consulta [Artifacts](artifacts.html) para ver los artefactos y ejemplos disponibles.
+La guía incluye perfiles de [paciente](StructureDefinition-patient-es-core.html), [profesional sanitario](StructureDefinition-practitioner-es-core.html), [rol profesional](StructureDefinition-practitioner-role-es-core.html), [organización sanitaria](StructureDefinition-organization-es-core.html) y [alergias e intolerancias](StructureDefinition-allergy-intolerance-es-core.html). Consulta [Artifacts](artifacts.html) para ver los artefactos y ejemplos disponibles.
 
 [eehrxf]: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17512-European-Health-Data-Space-specifications-for-the-European-electronic-health-exchange-format-EEHRxF-_en
