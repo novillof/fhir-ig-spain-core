@@ -19,7 +19,7 @@ jurisdiction: urn:iso:std:iso:3166#ES "Spain" # https://www.hl7.org/fhir/valuese
 experimental: false
 publisher:
   name: Francisco Novillo Pérez
-  url: https://github.com/novillof
+  url: mailto:fnovper@gmail.com
   email: fnovper@gmail.com
 # The dependencies property corresponds to IG.dependsOn. The key is the
 # package id and the value is the version (or dev/current). For advanced

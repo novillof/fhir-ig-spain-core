@@ -1,6 +1,6 @@
 # FHIR IG Spain Core
 
-Borrador de guía de implementación FHIR R4 (4.0.1) para demostrar la viabilidad de una guía base de ámbito nacional y facilitar el consenso con las comunidades autónomas, el Ministerio de Sanidad y el resto de actores involucrados en la interoperabilidad a nivel nacional. Incluye perfiles de paciente, profesional sanitario y rol profesional derivados de HL7 Europe Base and Core 2.0.1, con ejemplos ficticios. [Guía europea][eu-core].
+Borrador de guía de implementación FHIR R4 (4.0.1) para demostrar la viabilidad de una guía base de ámbito nacional y facilitar el consenso con las comunidades autónomas, el Ministerio de Sanidad y el resto de actores involucrados en la interoperabilidad a nivel nacional. Incluye perfiles de paciente, profesional sanitario, rol profesional y organización sanitaria derivados de HL7 Europe Base and Core 2.0.1, con ejemplos de uso. [Guía europea][eu-core].
 
 ## Compilar la guía
 

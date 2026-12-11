@@ -11,18 +11,23 @@ Description: "Profesional ficticia con los apellidos paterno y materno represent
 * name.family.extension[apellidoMaterno].valueString = "Vega"
 
 Instance: centro-salud-ejemplo
-InstanceOf: $OrganizationEuCore
+InstanceOf: OrganizationEsCore
 Usage: #example
-Title: "Centro de salud de ejemplo"
-Description: "Organización ficticia en la que ejerce la profesional del ejemplo."
+Title: "Centro de Salud de Sigüenza"
+Description: "Ejemplo basado en el Centro de Salud de Sigüenza y su código REGCESS oficial."
 
-* name = "Centro de Salud de Ejemplo"
+* name = "Centro de Salud de Sigüenza"
+* identifier[regcess].value = "819000177"
+* address.use = #work
+* address.district = "Sigüenza"
+* address.extension[provincia].valueString = "Guadalajara"
+* address.state = "Castilla-La Mancha"
 
 Instance: rol-profesional-atencion-primaria
 InstanceOf: PractitionerRoleEsCore
 Usage: #example
 Title: "Rol profesional en atención primaria"
-Description: "Ejemplo ficticio del rol de una médica de familia en un centro de salud."
+Description: "Ejemplo de una médica de familia ficticia con una vinculación simulada al Centro de Salud de Sigüenza."
 
 * active = true
 * practitioner = Reference(profesional-dos-apellidos)
