@@ -66,10 +66,6 @@ Description: "Perfil base del paciente en España, derivado de Patient (EU core)
 * insert CipAutSlice(cipAutMelilla, 80724000197, Melilla)
 
 * name.family ^short = "Apellidos del paciente tal como deben presentarse"
-* name.family.extension contains
-    $ApellidoPaterno named apellidoPaterno 0..1 and
-    $ApellidoMaterno named apellidoMaterno 0..1
-* name.family.extension[apellidoPaterno] ^short = "Apellido procedente del padre"
-* name.family.extension[apellidoMaterno] ^short = "Apellido procedente de la madre"
+* insert ApellidosPaternoMaterno
 
 * address.extension contains AddressProvinceEs named provincia 0..1

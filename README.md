@@ -1,6 +1,6 @@
 # FHIR IG Spain Core
 
-Borrador de guía de implementación FHIR R4 (4.0.1) para definir recursos base de interoperabilidad sanitaria en España. La primera versión incluye el perfil `PatientEsCore`, derivado de `Patient (EU core)` del paquete `hl7.fhir.eu.base#2.0.1`, y un ejemplo ficticio. El perfil reutiliza las dos extensiones estándar de FHIR para apellidos paterno y materno. [Perfil europeo][patient-eu-core].
+Borrador de guía de implementación FHIR R4 (4.0.1) para demostrar la viabilidad de una guía base de ámbito nacional y facilitar el consenso con las comunidades autónomas, el Ministerio de Sanidad y el resto de actores involucrados en la interoperabilidad a nivel nacional. Incluye perfiles de paciente, profesional sanitario y rol profesional derivados de HL7 Europe Base and Core 2.0.1, con ejemplos ficticios. [Guía europea][eu-core].
 
 ## Compilar la guía
 
@@ -20,7 +20,7 @@ Para generar y validar la guía HTML desde la raíz del repositorio, usa `_build
 
 - Borrador europeo de especificaciones del EEHRxF. El artículo 3.2 establece el uso de R4 en las representaciones con FHIR. [Texto del borrador][eehrxf-r4] y [consulta de la Comisión Europea][eehrxf].
 
-[patient-eu-core]: https://hl7.eu/fhir/base/2.0.1/StructureDefinition-patient-eu-core.html
+[eu-core]: https://hl7.eu/fhir/base/2.0.1/index.html
 [sushi]: https://fshschool.org/docs/sushi/installation/
 [publisher]: https://github.com/HL7/fhir-ig-publisher
 [eehrxf]: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17512-European-Health-Data-Space-specifications-for-the-European-electronic-health-exchange-format-EEHRxF-_en
