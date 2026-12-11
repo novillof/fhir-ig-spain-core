@@ -10,7 +10,7 @@ SUSHI genera los recursos JSON a partir de `input/fsh/` y los guarda en `fsh-gen
 sushi build .
 ```
 
-Para generar y validar la guía HTML desde la raíz del repositorio, usa `_build.sh`. Requiere Java, SUSHI y Jekyll. Si falta `input-cache/publisher.jar`, el script descarga FHIR IG Publisher 3.0.9 con `curl`. El Publisher ejecuta SUSHI y genera la guía en `output/es/index.html` y el informe de calidad en `output/qa.html`. [FHIR IG Publisher][publisher].
+Para generar y validar la guía HTML desde la raíz del repositorio, usa `_build.sh`. Requiere Java, SUSHI, Jekyll y `curl`. En cada ejecución consulta en GitHub la última versión estable de FHIR IG Publisher y reutiliza el JAR de esa versión si ya está en `input-cache/`. El Publisher ejecuta SUSHI y genera la guía en `output/es/index.html` y el informe de calidad en `output/qa.html`. [FHIR IG Publisher][publisher].
 
 ```sh
 ./_build.sh
