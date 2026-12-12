@@ -1,7 +1,7 @@
 Profile: OrganizationEsCore
 Parent: $OrganizationEuCore
 Id: organization-es-core
-Title: "Organización sanitaria (Spain Core)"
+Title: "Organización sanitaria (Spain Core)" 
 Description: "Perfil base de las organizaciones sanitarias en España. Permite identificar los centros inscritos en REGCESS e informar la provincia de sus direcciones."
 
 * identifier ^slicing.discriminator.type = #value
