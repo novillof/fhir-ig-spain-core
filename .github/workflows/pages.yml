@@ -37,6 +37,31 @@ jobs:
           ./_build.sh
           grep -Eq '<body[^>]*data-langs="es"' output/index.html
           test -s output/es/index.html
+      - name: Añadir Cloudflare Web Analytics
+        if: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN != '' }}
+        env:
+          CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+        run: |
+          ruby <<'RUBY'
+          require 'cgi'
+          require 'json'
+
+          token = ENV.fetch('CLOUDFLARE_WEB_ANALYTICS_TOKEN').strip
+          abort 'Falta el identificador del sitio de Cloudflare Web Analytics' if token.empty?
+
+          beacon = CGI.escapeHTML(JSON.generate(token: token))
+          source = 'https://static.cloudflareinsights.com/beacon.min.js'
+          script = %(<script type="module" src="#{source}" data-cf-beacon="#{beacon}"></script>)
+
+          Dir.glob('output/es/**/*.html').each do |path|
+            html = File.binread(path)
+            next if html.include?(source)
+
+            File.binwrite(path, html) if html.sub!(%r{</body\s*>}i) { |tag| "#{script}\n#{tag}" }
+          end
+
+          abort 'No se añadió Cloudflare Web Analytics a la portada' unless File.binread('output/es/index.html').include?(source)
+          RUBY
       - uses: actions/upload-pages-artifact@v5
         with:
           path: output
